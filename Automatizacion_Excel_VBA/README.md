@@ -1,16 +1,30 @@
-# Automatización con Excel y VBA
+# ⚙️ Automatización con Excel y VBA
 
-Repositorio de macros, plantillas y soluciones para automatizar procesos de análisis y generación de reportes.
+Esta carpeta contiene soluciones desarrolladas con Microsoft Excel y Visual Basic for Applications (VBA) para automatizar tareas, estandarizar procesos y facilitar el tratamiento y presentación de información.
 
-## Contenido previsto
+El propósito es mostrar aplicaciones prácticas de automatización: desde tareas repetitivas en hojas de cálculo hasta la generación de reportes y la integración de procedimientos de análisis.
 
-- Libros de Excel habilitados para macros (`.xlsm`).
-- Código VBA y módulos exportados (`.bas`, `.cls`, `.frm`).
-- Plantillas y ejemplos de automatización.
-- Guías de instalación y ejecución.
+## ¿Qué encontrarás aquí?
+- **Macros de Excel:** automatización de operaciones y secuencias de trabajo.
+- **Módulos VBA:** procedimientos, funciones y componentes reutilizables.
+- **Plantillas:** estructuras preparadas para organizar datos y ejecutar tareas.
+- **Generación de reportes:** herramientas para consolidar información y producir salidas estructuradas.
+- **Procesamiento de archivos:** ejemplos de importación, organización, validación y exportación de información.
+- **Documentación:** instrucciones de instalación, configuración y utilización de cada solución.
 
-## Ficha de cada solución
+## ¿Cómo se documentará cada herramienta?
+Cada publicación procurará indicar:
+1. Qué tarea o proceso automatiza.
+2. Qué versión de Excel y qué requisitos necesita.
+3. Cómo instalar o habilitar la solución.
+4. Qué datos de entrada requiere.
+5. Cómo se ejecuta y qué resultados genera.
+6. Qué limitaciones o consideraciones deben tenerse en cuenta.
 
-Describir tarea automatizada, requisitos, pasos de instalación, forma de ejecución, entradas, salidas y compatibilidad.
+## Formatos de publicación
+Según el propósito de cada recurso, se podrán incorporar libros de Excel XLSX o XLSM, módulos BAS, clases CLS, formularios FRM, documentación y capturas de pantalla.
 
-> Revisa el código antes de distribuirlo. No incluyas contraseñas, tokens, rutas privadas ni macros de terceros sin autorización.
+## Seguridad y uso responsable
+Los archivos habilitados para macros deben revisarse antes de ejecutarse. No se deben habilitar macros de fuentes desconocidas ni distribuir código sin autorización.
+
+Antes de publicar una herramienta se eliminarán contraseñas, tokens, rutas privadas, datos confidenciales y conexiones no destinadas a difusión. Algunas soluciones podrán presentarse mediante imágenes, documentación o resultados de ejemplo, sin compartir el código fuente ni la lógica propietaria.
