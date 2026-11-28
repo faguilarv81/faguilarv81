@@ -32,6 +32,20 @@ Modelización de portafolios, riesgo de mercado, VaR, simulación Monte Carlo, e
 ### 🤖 Automatización y análisis de datos
 Desarrollo de soluciones con Python y VBA para procesamiento de información, generación de reportes y automatización de tareas.
 
+## Modelos y herramientas descargables
+
+Biblioteca de archivos de Excel, modelos cuantitativos, herramientas de riesgo y recursos de investigación. Cada carpeta incluirá una descripción de su contenido, metodología e instrucciones de uso.
+
+| Área | Recursos |
+|---|---|
+| 📊 Modelos financieros | [Explorar carpeta](./Modelos_Financieros/) |
+| 📉 Modelos econométricos | [Explorar carpeta](./Modelos_Econometricos/) |
+| 📈 Gestión de riesgos | [Explorar carpeta](./Gestion_de_Riesgos/) |
+| 💻 Automatización Excel y VBA | [Explorar carpeta](./Automatizacion_Excel_VBA/) |
+| ⚖️ Investigación jurídica | [Explorar carpeta](./Investigacion_Juridica/) |
+
+*Los archivos se incorporarán progresivamente. Consulta el README de cada carpeta para conocer el propósito y las pautas de uso.*
+
 ## Experiencia profesional
 
 **Abogado en libre ejercicio — Quito**  
