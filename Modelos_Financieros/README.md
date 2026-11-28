@@ -1,24 +1,26 @@
-# Modelos financieros
+# 📊 Modelos financieros
 
-Repositorio de modelos y herramientas para análisis financiero, valoración y evaluación de inversiones.
+Esta carpeta reúne modelos, herramientas y ejercicios aplicados al análisis financiero y a la toma de decisiones de inversión. Su propósito es mostrar metodologías de evaluación, organización de información financiera y construcción de indicadores para interpretar el desempeño económico de activos, proyectos y portafolios.
 
-## Contenido
+## ¿Qué encontrarás aquí?
+- **Evaluación de inversiones:** herramientas para analizar flujos de caja, rentabilidad, costos, beneficios y viabilidad financiera de proyectos.
+- **Valoración financiera:** modelos y ejercicios para estimar valores, comparar escenarios y analizar los factores que inciden en una valoración.
+- **Análisis de portafolios:** instrumentos para organizar activos, estudiar su composición y evaluar su desempeño.
+- **Indicadores financieros:** medidas de rentabilidad, rendimiento, volatilidad y riesgo.
+- **Análisis de escenarios:** comparación de resultados bajo diferentes supuestos y condiciones de mercado.
 
-Aquí se publicarán libros de Excel (`.xlsx`, `.xlsm`) y archivos de apoyo relacionados con:
-- Análisis y evaluación de inversiones.
-- Construcción y seguimiento de portafolios.
-- Indicadores de rendimiento y riesgo.
-- Valoración y análisis financiero.
+## Aplicaciones
+Los recursos están orientados a apoyar el análisis financiero, la evaluación de alternativas y la presentación estructurada de resultados. Cada modelo se acompañará, cuando corresponda, de una explicación de su objetivo, metodología, supuestos y alcance.
 
-## Ficha de cada modelo
+## Organización de los archivos
+Los modelos se incorporarán progresivamente. Cada publicación podrá incluir:
+- Descripción del problema que aborda y su objetivo.
+- Metodología y principales supuestos.
+- Variables de entrada y resultados que genera.
+- Gráficos, indicadores o capturas de visualización.
+- Instrucciones de uso y observaciones sobre sus limitaciones.
 
-Al incorporar un archivo, documentar:
-- **Nombre del modelo:**
-- **Objetivo y problema que resuelve:**
-- **Metodología:**
-- **Variables y datos de entrada:**
-- **Resultados que genera:**
-- **Instrucciones de uso:**
-- **Versión y fecha de actualización:**
+## Publicación y uso
+Los archivos compartidos tendrán una finalidad demostrativa, académica o profesional, según se indique en cada caso. Algunas publicaciones podrán presentar resultados, tablas o visualizaciones sin exponer fórmulas ni lógica interna del modelo.
 
-> Antes de publicar, sustituye datos reales o confidenciales por datos de ejemplo y revisa las fórmulas y vínculos externos.
+**Nota:** los ejemplos y resultados no constituyen por sí solos recomendaciones de inversión. Su interpretación depende de los datos, supuestos y condiciones utilizados.
