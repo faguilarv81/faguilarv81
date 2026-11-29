@@ -11,8 +11,7 @@
 ## 🧭 Navegación
 
 - [Perfil profesional](#-perfil-profesional)
-- [Áreas de especialización](#-áreas-de-especialización)
-- [Biblioteca de modelos y herramientas](#-biblioteca-de-modelos-y-herramientas)
+- [Áreas de especialización y recursos](#-áreas-de-especialización-y-recursos)
 - [Proyectos y líneas de desarrollo](#-proyectos-y-líneas-de-desarrollo)
 - [Experiencia](#-experiencia)
 - [Formación](#-formación)
@@ -26,35 +25,25 @@ Mi trabajo combina investigación jurídica y jurisprudencial, análisis económ
 
 Me interesa desarrollar metodologías y soluciones reproducibles que permitan organizar información, evaluar escenarios y respaldar decisiones con evidencia.
 
-## 🎯 Áreas de especialización
+## 🎯 Áreas de especialización y recursos
 
-| Área | Líneas de trabajo |
-|---|---|
-| ⚖️ Derecho e investigación jurídica | Derecho constitucional y administrativo, litigación, jurisprudencia y análisis de precedentes |
-| 📊 Finanzas | Análisis financiero, valoración, inversiones y portafolios |
-| 📈 Gestión de riesgos | Riesgo de mercado, VaR, estrés, liquidez, solvencia y simulación |
-| 🔢 Análisis cuantitativo | Econometría, estadística, series de tiempo y modelos predictivos |
-| 💻 Desarrollo y automatización | Python, VBA, procesamiento de datos y generación de reportes |
-| 🤖 Inteligencia artificial | Herramientas de apoyo a la investigación, clasificación y análisis de información |
+Esta tabla reúne las principales áreas de trabajo, describe su alcance y enlaza directamente con la documentación y los recursos disponibles. Así, cada especialidad aparece una sola vez y la biblioteca queda integrada en el perfil.
 
-## 📚 Biblioteca de modelos y herramientas
-
-Este repositorio organiza recursos técnicos, modelos, metodologías y materiales demostrativos. Cada sección dispone de su propio índice y documentación para facilitar la consulta.
-
-| Colección | Contenido | Acceso |
+| Área | Alcance y líneas de trabajo | Recursos |
 |---|---|---|
-| 📊 Modelos financieros | Evaluación de inversiones, valoración, portafolios e indicadores | [Explorar →](./Modelos_Financieros/) |
-| 📈 Modelos econométricos | Series de tiempo, regresiones, estimaciones y pronósticos | [Explorar →](./Modelos_Econometricos/) |
-| 🛡️ Gestión de riesgos | VaR, pruebas de estrés, Monte Carlo y métricas de riesgo | [Explorar →](./Gestion_de_Riesgos/) |
-| ⚙️ Automatización Excel y VBA | Macros, módulos, plantillas y procesos automatizados | [Explorar →](./Automatizacion_Excel_VBA/) |
-| ⚖️ Investigación jurídica | Matrices jurisprudenciales, fichas, precedentes y líneas jurisprudenciales | [Explorar →](./Investigacion_Juridica/) |
+| ⚖️ **Derecho e investigación jurídica** | Investigación jurídica y jurisprudencial; derecho constitucional y administrativo; litigación; análisis de precedentes, reglas y evolución jurisprudencial. | [Explorar investigación jurídica →](./Investigacion_Juridica/) |
+| 📊 **Finanzas** | Análisis financiero, valoración de activos, evaluación de inversiones, construcción y seguimiento de portafolios e indicadores de rendimiento. | [Explorar modelos financieros →](./Modelos_Financieros/) |
+| 🛡️ **Gestión de riesgos** | Identificación y medición de riesgos; VaR, pruebas de estrés, simulación Monte Carlo y análisis de liquidez y solvencia. | [Explorar gestión de riesgos →](./Gestion_de_Riesgos/) |
+| 📈 **Análisis cuantitativo y econometría** | Estadística aplicada, regresiones, series de tiempo, estimación, pronósticos y evaluación de modelos. | [Explorar modelos econométricos →](./Modelos_Econometricos/) |
+| 💻 **Desarrollo y automatización** | Programación en Python y VBA, procesamiento y validación de datos, automatización de tareas y generación de reportes. | [Explorar automatización Excel y VBA →](./Automatizacion_Excel_VBA/) |
+| 🤖 **Inteligencia artificial** | Aplicación de IA para apoyar la investigación, organizar y recuperar información, clasificar documentos y desarrollar flujos de análisis asistido. | En desarrollo |
 
-### 🔎 Cómo consultar esta biblioteca
+### 🔎 Cómo consultar los recursos
 
-1. Selecciona la colección temática.
-2. Revisa su índice y la descripción de cada recurso.
+1. Selecciona el área de interés en la tabla.
+2. Accede a su colección para revisar el índice y la documentación.
 3. Consulta los requisitos, metodología y archivos disponibles.
-4. Sigue las instrucciones específicas antes de utilizar cada herramienta.
+4. Sigue las instrucciones específicas antes de ejecutar o utilizar cada herramienta.
 
 > **Nota:** los recursos se incorporarán progresivamente. La documentación distinguirá entre materiales disponibles, demostraciones y contenidos en preparación.
 
