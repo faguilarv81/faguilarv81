@@ -132,8 +132,8 @@ Exploración de herramientas para apoyar la investigación jurídica, la organiz
   <img src="https://img.shields.io/badge/UNL-Abogado-6C3483?style=flat-square" alt="UNL">
   <img src="https://img.shields.io/badge/EPN-MSc_Riesgo_Financiero-117A65?style=flat-square" alt="EPN">
   <img src="https://img.shields.io/badge/UDLA-Ingeniero_Comercial-2471A3?style=flat-square" alt="UDLA">
-
 </p>
+
 - **Abogado** — Universidad Nacional de Loja, 2016.
 - **Magíster en Riesgo Financiero (MSc)** — Escuela Politécnica Nacional, 2009.
 - **Ingeniero Comercial, mención en Finanzas y Economía** — UDLA, 2004.
