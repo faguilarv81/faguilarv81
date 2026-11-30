@@ -1,6 +1,6 @@
 <!-- PERFIL PROFESIONAL | README PRINCIPAL -->
 
-<h1 align="center">👨‍⚖️ Juan Francisco Aguilar</h1>
+<h1 align="left">Juan Francisco Aguilar</h1>
 
 <h3 align="center">Abogado · Analista económico-financiero · Especialista en riesgos · Investigador</h3>
 
