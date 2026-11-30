@@ -122,12 +122,12 @@ Exploración de herramientas para apoyar la investigación jurídica, la organiz
 
 ## Experiencia
 
-| Institución / actividad | Experiencia |
-|---|---|
-| **Abogado en libre ejercicio — Quito** · 2016–Presente | Litigación constitucional y administrativa, investigación jurisprudencial, derechos humanos, reparaciones y análisis de regulación financiera. |
-| **Gestión estratégica de portafolios** · 2005–Presente | Análisis de inversiones y construcción de portafolios mediante Markowitz, Monte Carlo, Sharpe, VaR, drawdown, beta y otros indicadores de riesgo y rendimiento. |
-| **Docente universitario — UDLA** · 2019–Marzo 2025 | Economía, finanzas y gestión de riesgos. Aplicación de casos, Excel/VBA y Python para análisis cuantitativo. |
-| **Banco Central del Ecuador — Dirección de Riesgos e Investigaciones Económicas** · 2005–2013 | Gestión de riesgos, ALM, VaR, stress testing, simulación Monte Carlo, CreditMetrics, reservas, límites, alertas, liquidez y solvencia. |
+| Actividad | Institución | Fecha | Experiencia |
+|---|---|---|---|
+| **Abogado | libre ejercicio** | | 2016–Presente | Litigación constitucional y administrativa, investigación jurisprudencial, derechos humanos, reparaciones y análisis de regulación financiera. |
+| **Gestión estratégica de portafolios** | | 2005–Presente | Análisis de inversiones y construcción de portafolios mediante Markowitz, Monte Carlo, Sharpe, VaR, drawdown, beta y otros indicadores de riesgo y rendimiento. |
+| **Docente universitario** | **UDLA** | 2019–Marzo 2025 | Economía, finanzas y gestión de riesgos. Aplicación de casos, Excel/VBA y Python para análisis cuantitativo. |
+| **BCE** | | 2005–2013 | Gestión de riesgos, ALM, VaR, stress testing, simulación Monte Carlo, CreditMetrics, reservas, límites, alertas, liquidez y solvencia. |
 
 ## Formación
 
