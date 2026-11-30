@@ -52,7 +52,7 @@ Las áreas profesionales y sus recursos se presentan en un único catálogo para
   </thead>
   <tbody>
     <tr>
-      <td align="center"><h3>⚖️</h3><strong>Derecho</strong></td>
+      <td align="center"><strong>Derecho</strong></td>
       <td>Investigación jurídica y jurisprudencial; derecho constitucional y administrativo; litigación; análisis de precedentes, reglas y evolución jurisprudencial.</td>
       <td align="center"><a href="./Investigacion_Juridica/"><img src="https://img.shields.io/badge/EXPLORAR-6C3483?style=for-the-badge&logo=github&logoColor=white" alt="Explorar investigación jurídica"></a></td>
     </tr>
