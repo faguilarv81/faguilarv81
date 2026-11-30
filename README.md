@@ -21,7 +21,7 @@
 
 ## Navegación rápida
 
-<p align="center">
+<p align="left">
   <a href="#-perfil-profesional"><img src="https://img.shields.io/badge/Perfil-34495E?style=for-the-badge" alt="Perfil"></a>
   <a href="#-especialidades-y-recursos"><img src="https://img.shields.io/badge/Especialidades-2874A6?style=for-the-badge" alt="Especialidades"></a>
   <a href="#-proyectos"><img src="https://img.shields.io/badge/Proyectos-7D3C98?style=for-the-badge" alt="Proyectos"></a>
