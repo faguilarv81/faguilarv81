@@ -124,19 +124,19 @@ Exploración de herramientas para apoyar la investigación jurídica, la organiz
 
 | Actividad | Institución | Fecha | Experiencia |
 |---|---|---|---|
-| **Abogado** | **libre ejercicio profesional** | | 2016–Presente | Litigación constitucional y administrativa, investigación jurisprudencial, derechos humanos, reparaciones y análisis de regulación financiera. |
-| **Gestión estratégica de portafolios** |**libre ejercicio profesional** | 2005–Presente | Análisis de inversiones y construcción de portafolios mediante Markowitz, Monte Carlo, Sharpe, VaR, drawdown, beta y otros indicadores de riesgo y rendimiento. |
+| **Abogado** | **Libre ejercicio profesional** | | 2016–Presente | Litigación constitucional y administrativa, investigación jurisprudencial, derechos humanos, reparaciones y análisis de regulación financiera. |
+| **Gestión estratégica de portafolios** |**Libre ejercicio profesional** | 2005–Presente | Análisis de inversiones y construcción de portafolios mediante Markowitz, Monte Carlo, Sharpe, VaR, drawdown, beta y otros indicadores de riesgo y rendimiento. |
 | **Docente universitario** | **UDLA** | 2019–2025 | Economía, finanzas y gestión de riesgos. Aplicación de casos, Excel/VBA y Python para análisis cuantitativo. |
-| **BCE** |||| 2005–2013 | Gestión de riesgos, ALM, VaR, stress testing, simulación Monte Carlo, CreditMetrics, reservas, límites, alertas, liquidez y solvencia. |
 
 ## Formación
+| **Gestión de riesgos** |**BCE**||| 2005–2013 | Gestión de riesgos, ALM, VaR, stress testing, simulación Monte Carlo, CreditMetrics, reservas, límites, alertas, liquidez y solvencia. |
 
 <p>
   <img src="https://img.shields.io/badge/UNL-Abogado-6C3483?style=flat-square" alt="UNL">
   <img src="https://img.shields.io/badge/EPN-MSc_Riesgo_Financiero-117A65?style=flat-square" alt="EPN">
   <img src="https://img.shields.io/badge/UDLA-Ingeniero_Comercial-2471A3?style=flat-square" alt="UDLA">
-</p>
 
+</p>
 - **Abogado** — Universidad Nacional de Loja, 2016.
 - **Magíster en Riesgo Financiero (MSc)** — Escuela Politécnica Nacional, 2009.
 - **Ingeniero Comercial, mención en Finanzas y Economía** — UDLA, 2004.
