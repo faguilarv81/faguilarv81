@@ -1,19 +1,14 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center" width="80">
 <h2>JA</h2>
-</td>
-<td align="left">
+
 <h1>JUAN FRANCISCO AGUILAR</h1>
-<p>ABOGADO · ANÁLISIS FINANCIERO · RIESGOS · INVESTIGACIÓN</p>
-</td>
-</tr>
-</table>
+
+<p><strong>ABOGADO</strong> · ANÁLISIS FINANCIERO · RIESGOS · INVESTIGACIÓN</p>
 
 </div>
+
 
 
 <!-- PERFIL PROFESIONAL | README PRINCIPAL -->
