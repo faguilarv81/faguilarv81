@@ -12,9 +12,7 @@
   <img src="https://img.shields.io/badge/TECNOLOGÍA-Python-21618C?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
 
-<p align="left">
-  <em>Integro derecho, finanzas, análisis cuantitativo y tecnología para transformar información compleja en análisis estructurado y decisiones fundamentadas.</em>
-</p>
+<p align="left"> Integro derecho, finanzas, análisis cuantitativo y tecnología para transformar información compleja en análisis estructurado y decisiones fundamentadas.</p>
 
 ---
 
