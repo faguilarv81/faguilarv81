@@ -1,8 +1,7 @@
 <!-- PERFIL PROFESIONAL | README PRINCIPAL -->
 
-<h1 align="left">Juan Francisco Aguilar</h1>
-<p align="left"><strong>ABOGADO</strong> · <strong>ANÁLISIS ECONÓMICO FINANCIERO</strong> · <strong>RIESGOS</strong> · <strong>INVESTIGACIÓN</strong></p>
-<h3 align="left">Abogado · Análisis económico-financiero · Riesgos · Investigación</h3>
+<h1 align="left">JUAN FRANCISCO AGUILAR VITERI</h1>
+<p align="left"><strong>ABOGADO · ANÁLISIS ECONÓMICO FINANCIERO · RIESGOS · INVESTIGACIÓN</strong></p>
 
 <p align="left">
   <a href="https://www.linkedin.com/in/juan-francisco-aguilar-viteri-485ab51a9">
