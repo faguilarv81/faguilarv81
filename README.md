@@ -85,7 +85,7 @@ Las áreas profesionales y sus recursos se presentan en un único catálogo para
 </table>
 
 <p align="left">
-  <strong>📌 Explora las colecciones, consulta sus README y revisa los requisitos antes de utilizar cada recurso.</strong>
+  <strong> Explora las colecciones, consulta sus README y revisa los requisitos antes de utilizar cada recurso.</strong>
 </p>
 
 > Los recursos se incorporarán progresivamente. La documentación distinguirá entre materiales disponibles, demostraciones y contenidos en preparación.
@@ -95,25 +95,25 @@ Las áreas profesionales y sus recursos se presentan en un único catálogo para
 ## Proyectos
 
 <details>
-<summary><strong>🔎 Buscador y análisis jurisprudencial</strong></summary>
+<summary><strong> Buscador y análisis jurisprudencial</strong></summary>
 <br>
 Herramientas para localizar, filtrar, clasificar y comparar decisiones judiciales nacionales e internacionales. Incluye como líneas de trabajo fichas individuales, problemas jurídicos, ratio decidendi, obiter dicta, reglas y evolución jurisprudencial.
 </details>
 
 <details>
-<summary><strong>📊 Modelos financieros y de riesgo</strong></summary>
+<summary><strong> Modelos financieros y de riesgo</strong></summary>
 <br>
 Modelización de portafolios, análisis de inversiones, medición de riesgo de mercado, VaR, simulación Monte Carlo, escenarios y pruebas de estrés.
 </details>
 
 <details>
-<summary><strong>⚙️ Automatización y análisis de datos</strong></summary>
+<summary><strong> Automatización y análisis de datos</strong></summary>
 <br>
 Desarrollo de programas y flujos de trabajo para procesar información, automatizar tareas, validar datos y generar reportes.
 </details>
 
 <details>
-<summary><strong>🧠 Investigación asistida por IA</strong></summary>
+<summary><strong> Investigación asistida por IA</strong></summary>
 <br>
 Exploración de herramientas para apoyar la investigación jurídica, la organización documental, la recuperación de información y el análisis estructurado de fuentes.
 </details>
