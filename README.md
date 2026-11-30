@@ -13,13 +13,13 @@
   <img src="https://img.shields.io/badge/TECNOLOGÍA-Python-21618C?style=for-the-badge&logo=python&logoColor=white" alt="Python">
 </p>
 
-<p align="center">
+<p align="left">
   <em>Integro derecho, finanzas, análisis cuantitativo y tecnología para transformar información compleja en análisis estructurado y decisiones fundamentadas.</em>
 </p>
 
 ---
 
-## 🧭 Navegación rápida
+## Navegación rápida
 
 <p align="center">
   <a href="#-perfil-profesional"><img src="https://img.shields.io/badge/Perfil-34495E?style=for-the-badge" alt="Perfil"></a>
@@ -30,7 +30,7 @@
   <a href="#-contacto"><img src="https://img.shields.io/badge/Contacto-0A66C2?style=for-the-badge" alt="Contacto"></a>
 </p>
 
-## 👤 Perfil profesional
+## Perfil profesional
 
 Mi trabajo combina investigación jurídica y jurisprudencial, análisis económico-financiero, gestión de riesgos, econometría, modelización, valoración y automatización mediante **Python, VBA y herramientas de análisis de datos**.
 
@@ -38,7 +38,7 @@ Me interesa desarrollar metodologías y soluciones reproducibles que permitan or
 
 ---
 
-## 🎯 Especialidades y recursos
+## Especialidades y recursos
 
 Las áreas profesionales y sus recursos se presentan en un único catálogo para facilitar la consulta, evitar repeticiones y acceder directamente a cada colección.
 
@@ -84,7 +84,7 @@ Las áreas profesionales y sus recursos se presentan en un único catálogo para
   </tbody>
 </table>
 
-<p align="center">
+<p align="left">
   <strong>📌 Explora las colecciones, consulta sus README y revisa los requisitos antes de utilizar cada recurso.</strong>
 </p>
 
@@ -92,7 +92,7 @@ Las áreas profesionales y sus recursos se presentan en un único catálogo para
 
 ---
 
-## 🧪 Proyectos
+## Proyectos
 
 <details>
 <summary><strong>🔎 Buscador y análisis jurisprudencial</strong></summary>
@@ -120,16 +120,16 @@ Exploración de herramientas para apoyar la investigación jurídica, la organiz
 
 ---
 
-## 💼 Experiencia
+## Experiencia
 
 | Institución / actividad | Experiencia |
 |---|---|
-| ⚖️ **Abogado en libre ejercicio — Quito** · 2016–Presente | Litigación constitucional y administrativa, investigación jurisprudencial, derechos humanos, reparaciones y análisis de regulación financiera. |
-| 📊 **Gestión estratégica de portafolios** · 2005–Presente | Análisis de inversiones y construcción de portafolios mediante Markowitz, Monte Carlo, Sharpe, VaR, drawdown, beta y otros indicadores de riesgo y rendimiento. |
-| 🎓 **Docente universitario — UDLA** · 2019–Marzo 2025 | Economía, finanzas y gestión de riesgos. Aplicación de casos, Excel/VBA y Python para análisis cuantitativo. |
-| 🏦 **Banco Central del Ecuador — Dirección de Riesgos e Investigaciones Económicas** · 2005–2013 | Gestión de riesgos, ALM, VaR, stress testing, simulación Monte Carlo, CreditMetrics, reservas, límites, alertas, liquidez y solvencia. |
+| **Abogado en libre ejercicio — Quito** · 2016–Presente | Litigación constitucional y administrativa, investigación jurisprudencial, derechos humanos, reparaciones y análisis de regulación financiera. |
+| **Gestión estratégica de portafolios** · 2005–Presente | Análisis de inversiones y construcción de portafolios mediante Markowitz, Monte Carlo, Sharpe, VaR, drawdown, beta y otros indicadores de riesgo y rendimiento. |
+| **Docente universitario — UDLA** · 2019–Marzo 2025 | Economía, finanzas y gestión de riesgos. Aplicación de casos, Excel/VBA y Python para análisis cuantitativo. |
+| **Banco Central del Ecuador — Dirección de Riesgos e Investigaciones Económicas** · 2005–2013 | Gestión de riesgos, ALM, VaR, stress testing, simulación Monte Carlo, CreditMetrics, reservas, límites, alertas, liquidez y solvencia. |
 
-## 🎓 Formación
+## Formación
 
 <p>
   <img src="https://img.shields.io/badge/UNL-Abogado-6C3483?style=flat-square" alt="UNL">
@@ -141,14 +141,14 @@ Exploración de herramientas para apoyar la investigación jurídica, la organiz
 - **Magíster en Riesgo Financiero (MSc)** — Escuela Politécnica Nacional, 2009.
 - **Ingeniero Comercial, mención en Finanzas y Economía** — UDLA, 2004.
 
-## 📑 Investigación y publicaciones
+## Investigación y publicaciones
 
 - Evaluador del *Boletín de Coyuntura*, Observatorio Económico y Social de Tungurahua, 2020–Presente.
 - Modelos para remesas y gestión de inventarios, Banco Central del Ecuador.
 - Propuesta de reforma jurídica para la protección de servidores públicos frente al acoso laboral.
 - Desarrollo de guías, modelos y herramientas financieras en Excel.
 
-## 🧰 Tecnologías
+## Tecnologías
 
 <p align="left">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
@@ -159,7 +159,7 @@ Exploración de herramientas para apoyar la investigación jurídica, la organiz
   <img src="https://img.shields.io/badge/Análisis_financiero-B9770E?style=for-the-badge" alt="Análisis financiero">
 </p>
 
-## 📬 Contacto
+## Contacto
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juan-francisco-aguilar-viteri-485ab51a9">
