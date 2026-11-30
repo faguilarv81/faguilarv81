@@ -57,27 +57,27 @@ Las áreas profesionales y sus recursos se presentan en un único catálogo para
       <td align="center"><a href="./Investigacion_Juridica/"><img src="https://img.shields.io/badge/EXPLORAR-6C3483?style=for-the-badge&logo=github&logoColor=white" alt="Explorar investigación jurídica"></a></td>
     </tr>
     <tr>
-      <td align="center"><h3>📊</h3><strong>Finanzas</strong></td>
+      <td align="center"><strong>Finanzas</strong></td>
       <td>Análisis financiero, valoración de activos, evaluación de inversiones, construcción y seguimiento de portafolios e indicadores de rendimiento.</td>
       <td align="center"><a href="./Modelos_Financieros/"><img src="https://img.shields.io/badge/EXPLORAR-117A65?style=for-the-badge&logo=github&logoColor=white" alt="Explorar modelos financieros"></a></td>
     </tr>
     <tr>
-      <td align="center"><h3>🛡️</h3><strong>Riesgos</strong></td>
+      <td align="center"><strong>Riesgos</strong></td>
       <td>Identificación y medición de riesgos; VaR, pruebas de estrés, simulación Monte Carlo y análisis de liquidez y solvencia.</td>
       <td align="center"><a href="./Gestion_de_Riesgos/"><img src="https://img.shields.io/badge/EXPLORAR-2471A3?style=for-the-badge&logo=github&logoColor=white" alt="Explorar gestión de riesgos"></a></td>
     </tr>
     <tr>
-      <td align="center"><h3>📈</h3><strong>Econometría</strong></td>
+      <td align="center"><strong>Econometría</strong></td>
       <td>Estadística aplicada, regresiones, series de tiempo, estimación, pronósticos y evaluación de modelos.</td>
       <td align="center"><a href="./Modelos_Econometricos/"><img src="https://img.shields.io/badge/EXPLORAR-2874A6?style=for-the-badge&logo=github&logoColor=white" alt="Explorar modelos econométricos"></a></td>
     </tr>
     <tr>
-      <td align="center"><h3>💻</h3><strong>Desarrollo</strong></td>
+      <td align="center"><strong>Desarrollo</strong></td>
       <td>Programación en Python y VBA, procesamiento y validación de datos, automatización de tareas y generación de reportes.</td>
       <td align="center"><a href="./Automatizacion_Excel_VBA/"><img src="https://img.shields.io/badge/EXPLORAR-5D6D7E?style=for-the-badge&logo=github&logoColor=white" alt="Explorar automatización"></a></td>
     </tr>
     <tr>
-      <td align="center"><h3>🤖</h3><strong>Inteligencia artificial</strong></td>
+      <td align="center"><strong>Inteligencia artificial</strong></td>
       <td>Aplicación de IA para apoyar la investigación, organizar y recuperar información, clasificar documentos y desarrollar flujos de análisis asistido.</td>
       <td align="center"><img src="https://img.shields.io/badge/EN_DESARROLLO-E67E22?style=for-the-badge" alt="En desarrollo"></td>
     </tr>
