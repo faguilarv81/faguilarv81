@@ -161,7 +161,7 @@ Exploración de herramientas para apoyar la investigación jurídica, la organiz
 
 ## Contacto
 
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/juan-francisco-aguilar-viteri-485ab51a9">
     <img src="https://img.shields.io/badge/LinkedIn-Visitar_perfil_profesional-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Visitar LinkedIn">
   </a>
@@ -170,5 +170,5 @@ Exploración de herramientas para apoyar la investigación jurídica, la organiz
 ---
 
 <p align="center">
-  <strong>✨ Conocimiento especializado que se convierte en decisiones fundamentadas.</strong>
+  <strong> Conocimiento especializado que se convierte en decisiones fundamentadas.</strong>
 </p>
