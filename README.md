@@ -2,9 +2,9 @@
 
 <h1 align="left">Juan Francisco Aguilar</h1>
 
-<h3 align="center">Abogado · Analista económico-financiero · Especialista en riesgos · Investigador</h3>
+<h3 align="left">Abogado · Analista económico-financiero · Especialista en riesgos · Investigador</h3>
 
-<p align="center">
+<p align="left">
   <a href="https://www.linkedin.com/in/juan-francisco-aguilar-viteri-485ab51a9">
     <img src="https://img.shields.io/badge/LINKEDIN-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
